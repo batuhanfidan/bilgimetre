@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  /* Enerjik ciddiyet: açık zemin + kobalt + turuncu */
+  --color-canvas: #f4f6fa;      /* sayfa zemini (saf beyaz değil) */
+  --color-card: #ffffff;
+  --color-line: #e2e4e9;
+  --color-ink: #16181d;
+  --color-ink-soft: #6b7280;
+  --color-cobalt: #2743e3;
+  --color-cobalt-deep: #1d33b8;
+  --color-cobalt-tint: #f3f5fe;
+  --color-ember: #e8590c;       /* enerji vurgusu */
+  --color-correct: #1d9e75;
+  --color-correct-tint: #e1f5ee;
+  --color-wrong: #d64545;
+  --color-wrong-tint: #fcebeb;
+  --color-hint: #854f0b;
+  --color-hint-tint: #fdf8e7;
+  --color-hint-line: #f0d789;
+
+  /* Kategori renkleri */
+  --color-cat-tarih: #d85a30;
+  --color-cat-cografya: #1d9e75;
+  --color-cat-bilim: #2743e3;
+  --color-cat-sanat: #7f77dd;
+  --color-cat-spor: #e8590c;
+  --color-cat-edebiyat: #d4537e;
+  --color-cat-dizifilm: #c9820c;
+  --color-cat-muzik: #0e8f9e;
+  --color-cat-mitoloji: #6b3fa0;
+  --color-cat-teknoloji: #47566b;
+  --color-cat-unluler: #8c2f39;
+  --color-cat-bayraklar: #1e3a5f;
+
+  --font-display: "Archivo", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+html {
+  background: var(--color-canvas);
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.display {
+  font-family: var(--font-display);
+  font-stretch: 110%;
+  letter-spacing: -0.02em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-cobalt);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
