@@ -39,4 +39,8 @@ export const MITOLOJI: Question[] = [
     written: { accepted: ["Set", "Seth"], hints: ["Çölün ve kaosun tanrısı olarak bilinir.", "Osiris'in kardeşi, Horus'un amcasıdır.", "Adı üç harflidir: S, E, T."] } },
   { id: "mi-o7", category: "mitoloji", difficulty: "orta", text: "Yunan mitolojisinde şarap ve coşku tanrısı kimdir?", options: ["Apollon", "Dionysos", "Pan", "Hermes"], answer: 1,
     written: { accepted: ["Dionysos"], hints: ["Şölenler ve coşkulu kutlamalarla ilişkilendirilir.", "Roma mitolojisindeki karşılığı Bacchus'tur.", "Üzüm bağları ve şarap yapımının koruyucusudur."] } },
+  { id: "mi-o8", category: "mitoloji", difficulty: "orta", text: "Zerdüşt tarafından kurulan eski Pers dininin adı nedir?", options: ["Zerdüştlük", "Maniheizm", "Mitraizm", "Hinduizm"], answer: 0,
+    written: { accepted: ["Zerdüştlük", "Zoroastrianizm"], hints: ["Ateş, kutsal bir sembol olarak tapınaklarda korunur.", "Tek tanrısı Ahura Mazda'dır.", "İyilik-kötülük düalizmi üzerine kuruludur; adını kurucusundan alır."] } },
+  { id: "mi-o9", category: "mitoloji", difficulty: "orta", text: "Doğayla uyum içinde yaşamayı ve 'yol'u izlemeyi öğütleyen eski Çin felsefesi hangisidir?", options: ["Taoizm", "Konfüçyüsçülük", "Budizm", "Şintoizm"], answer: 0,
+    written: { accepted: ["Taoizm", "Daoizm"], hints: ["Kurucusu Lao Tzu kabul edilir.", "Yin-yang kavramıyla yakından ilişkilidir.", "Temel metni 'Tao Te Ching'dir."] } },
 ];
